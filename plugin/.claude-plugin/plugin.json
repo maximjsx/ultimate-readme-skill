@@ -1,10 +1,15 @@
 {
   "name": "ultimate-readme",
-  "description": "GitHub READMEs designed for the one project they describe: banners, buttons, badges and diagrams sized to the content, only true facts, none of the AI look.",
+  "displayName": "Ultimate README",
+  "description": "READMEs that look designed, not generated.",
   "version": "0.1.0",
   "author": {
     "name": "maximjsx"
   },
   "license": "MIT",
-  "keywords": ["readme", "github", "documentation", "markdown", "design", "skill"]
+  "homepage": "https://github.com/maximjsx/ultimate-readme-skill",
+  "repository": "https://github.com/maximjsx/ultimate-readme-skill",
+  "supportUrl": "https://github.com/maximjsx/ultimate-readme-skill/issues",
+  "privacyPolicyUrl": "https://github.com/maximjsx/ultimate-readme-skill/blob/main/PRIVACY.md",
+  "keywords": ["readme", "github", "documentation", "markdown", "design", "open source"]
 }
