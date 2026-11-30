@@ -1,0 +1,13 @@
+{
+  "name": "ultimate-readme-skill",
+  "owner": {
+    "name": "maximjsx"
+  },
+  "plugins": [
+    {
+      "name": "ultimate-readme",
+      "source": "./",
+      "description": "GitHub READMEs designed for the one project they describe, without the AI look."
+    }
+  ]
+}
