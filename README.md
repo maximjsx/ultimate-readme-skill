@@ -1,25 +1,28 @@
 <div align="center">
 
-<img width="760" src="assets/banner.svg" alt="ultimate-readme">
+<img width="760" src="assets/banner.svg" alt="ultimate-readme, a Claude skill">
 
 **A Claude skill that designs the README for the one project in front of it.**
 
-[![Agent Skill](https://img.shields.io/badge/agent_skill-Claude-cf556c?style=flat&logo=claude&logoColor=white)](https://agentskills.io)
+[![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://agentskills.io)
 [![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
 [![License](https://img.shields.io/badge/license-MIT-fcb69f?style=flat)](LICENSE)
 
 <a href="#install"><img height="52" src="assets/button-install.svg" alt="Install"></a>
-<a href="examples"><img height="52" src="assets/button-examples.svg" alt="Examples"></a>
+<a href="#examples"><img height="52" src="assets/button-examples.svg" alt="Examples"></a>
 
 </div>
 
-It reads the code, the manifest, `git tag`, the changelog and the store pages before it writes a word, then decides how much page the project deserves. A two-command plugin gets one screen of Markdown. A library with releases, users and a Discord gets a banner, buttons, a badge row, a diagram and a table of contents. Palette, font and hero come from the project itself, so two READMEs from the skill don't look alike.
+Ask an AI for a README and you get the same page as everyone else: an emoji on every heading, a "Why X?" section, six bullets that each start with a bold label, a wall of badges in five colors. With this skill Claude designs the page for your project instead.
 
-Nothing on the page is made up. A link, number or screenshot it could not find is left out, and the reply tells you what to add.
+It reads the code, the tags and the store pages, decides how much page the project needs, and picks a palette, a font and a hero that fit it. A small plugin gets one clean screen; a big library gets banners, buttons, diagrams and a table of contents. Every link, number and feature on the page is one it found.
 
-## With and without
+The banners, title text, headings and buttons are drawn by [readme-art](https://github.com/maximjsx/readme-art) from a plain URL: vector SVGs in the project's colors, no image model and no image generation cost. Everything on this page, including the headings, came from it.
 
-Tempest is a made-up weather plugin. Same code, same prompt, Claude without the skill on the left, with it on the right.
+<a id="with-and-without"></a>
+<h2><img height="44" src="assets/heading-with-and-without.svg" alt="With and without"></h2>
+
+Wardrobe is a made-up cosmetics plugin. Same code, same prompt, Claude without the skill on the left, with it on the right.
 
 <table>
   <tr>
@@ -27,27 +30,28 @@ Tempest is a made-up weather plugin. Same code, same prompt, Claude without the 
     <th>With ultimate-readme</th>
   </tr>
   <tr>
-    <td><a href="examples/tempest-without-skill"><img src="assets/example-tempest-without-skill.jpg" alt="Tempest README without the skill"></a></td>
-    <td><a href="examples/tempest"><img src="assets/example-tempest.jpg" alt="Tempest README with the skill"></a></td>
+    <td><a href="examples/wardrobe-without-skill"><img src="assets/example-wardrobe-without-skill.jpg" alt="Wardrobe README without the skill"></a></td>
+    <td><a href="examples/wardrobe"><img src="assets/example-wardrobe.jpg" alt="Wardrobe README with the skill"></a></td>
   </tr>
 </table>
 
-The left one has the usual habits: `·` separators, "Vanilla weather is a sky texture. Tempest..." framing, a bold label on every row, `---` under the header. The right one picked a stormy palette from the subject, drew its headings in the same colors and explains the weather with a table instead of adjectives.
+The left one is correct but could belong to any plugin: default badges in mixed colors, a table of contents on a short page, `---` between sections, a bold label on every bullet. The right one took a pastel palette from the subject, put the cosmetic slots in a table and explains the packet flow with one diagram.
 
-## Examples
+<a id="examples"></a>
+<h2><img height="44" src="assets/heading-examples.svg" alt="Examples"></h2>
 
-First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRide, PassengerAPI and FancyDamageIndicator are real plugins, written from their repositories; Wardrobe was a test prompt like Tempest. Click one for the whole page.
+First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRide, PassengerAPI and FancyDamageIndicator are real plugins, written from their repositories; Tempest was a test prompt like Wardrobe. Click one for the whole page.
 
 <table>
   <tr>
     <td width="33%"><a href="examples/fancyphysics"><img src="assets/example-fancyphysics.jpg" alt="FancyPhysics"></a></td>
     <td width="33%"><a href="examples/hologramlib"><img src="assets/example-hologramlib.jpg" alt="HologramLib"></a></td>
-    <td width="33%"><a href="examples/wardrobe"><img src="assets/example-wardrobe.jpg" alt="Wardrobe"></a></td>
+    <td width="33%"><a href="examples/tempest"><img src="assets/example-tempest.jpg" alt="Tempest"></a></td>
   </tr>
   <tr>
     <td align="center"><sub>The author's own logo kept as the hero, the GIF right under it</sub></td>
     <td align="center"><sub>Two badge rows and a table of contents for a big library</sub></td>
-    <td align="center"><sub>Pastel palette, one sequence diagram of the packet flow</sub></td>
+    <td align="center"><sub>Storm colors for a weather plugin, the events as a table</sub></td>
   </tr>
   <tr>
     <td><a href="examples/simplemobride"><img src="assets/example-simplemobride.jpg" alt="SimpleMobRide"></a></td>
@@ -61,7 +65,8 @@ First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRi
   </tr>
 </table>
 
-## How it decides
+<a id="how-it-works"></a>
+<h2><img height="44" src="assets/heading-how-it-works.svg" alt="How it works"></h2>
 
 | Step | What happens |
 |---|---|
@@ -71,9 +76,10 @@ First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRi
 | Write | Features as short bullets, a table, a paragraph or pictures, depending on what they are. No hype words, no emoji headings. |
 | Check | Every URL resolves, every number is live, every code sample uses real names. |
 
-Banners, headings, buttons and particles come from [readme-art](https://github.com/maximjsx/readme-art), badges from shields.io. The toolbox knows where the numbers live for npm, PyPI, crates.io, Docker Hub, Maven Central, JitPack, Modrinth, SpigotMC, Hangar and bStats.
+Badges come from shields.io, and the skill knows where the numbers live for npm, PyPI, crates.io, Docker Hub, Maven Central, JitPack, Modrinth, SpigotMC, Hangar and bStats. Whatever it can't find, like a showcase video or a Discord invite, it leaves out and asks you for.
 
-## Install
+<a id="install"></a>
+<h2><img height="44" src="assets/heading-install.svg" alt="Install"></h2>
 
 Claude Code:
 
@@ -82,13 +88,15 @@ Claude Code:
 /plugin install ultimate-readme@ultimate-readme-skill
 ```
 
-Or copy `skills/ultimate-readme` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project).
+Any agent the [skills CLI](https://skills.sh) supports (Claude Code, Cursor, Codex and others):
 
-claude.ai: zip `skills/ultimate-readme` and upload it under Settings > Capabilities > Skills.
+```
+npx skills add maximjsx/ultimate-readme-skill
+```
 
-Other tools: load the folder if they support [Agent Skills](https://agentskills.io), otherwise paste `SKILL.md` into `AGENTS.md`.
+Or copy `skills/ultimate-readme` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project). On claude.ai, zip `skills/ultimate-readme` and upload it under Settings > Capabilities > Skills.
 
-Then ask for it the way you would ask a person: "write a README for this", "redesign the README", "make my profile README". Hand it what it can't find on its own, like a showcase video or a Discord invite.
+Then ask for it the way you would ask a person: "write a README for this", "redesign the README", "make my profile README".
 
 <details>
 <summary>Files</summary>
