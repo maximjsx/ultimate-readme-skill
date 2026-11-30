@@ -2,7 +2,7 @@
 
 <img width="760" src="assets/hero.svg" alt="ultimate-readme, a Claude skill">
 
-**A Claude skill that designs the README for the one project in front of it.**
+**A Claude skill that designs READMEs properly.**
 
 [![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://agentskills.io)
 [![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
