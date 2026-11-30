@@ -6,6 +6,7 @@
 
 [![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://agentskills.io)
 [![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
+[![skills.sh installs](https://skills.sh/b/maximjsx/ultimate-readme-skill)](https://skills.sh/maximjsx/ultimate-readme-skill)
 [![License](https://img.shields.io/badge/license-MIT-fcb69f?style=flat)](LICENSE)
 
 <a href="#install"><img align="middle" height="61" src="assets/button-install-ring.svg" alt="Install"></a>
