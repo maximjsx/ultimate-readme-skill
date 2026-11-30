@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="760" src="assets/banner.svg" alt="ultimate-readme, a Claude skill">
+<img width="760" src="assets/hero.svg" alt="ultimate-readme, a Claude skill">
 
 **A Claude skill that designs the README for the one project in front of it.**
 
