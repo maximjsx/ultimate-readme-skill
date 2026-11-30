@@ -1,5 +1,6 @@
 {
   "name": "ultimate-readme-skill",
+  "description": "Claude skill for READMEs that look designed, not generated.",
   "owner": {
     "name": "maximjsx"
   },
