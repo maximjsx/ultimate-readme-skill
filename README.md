@@ -8,8 +8,8 @@
 [![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
 [![License](https://img.shields.io/badge/license-MIT-fcb69f?style=flat)](LICENSE)
 
-<a href="#install"><img height="61" src="assets/button-install-ring.svg" alt="Install"></a>
-<a href="#examples"><img height="52" src="assets/button-examples.svg" alt="Examples"></a>
+<a href="#install"><img align="middle" height="61" src="assets/button-install-ring.svg" alt="Install"></a>
+<a href="#examples"><img align="middle" height="52" src="assets/button-examples.svg" alt="Examples"></a>
 
 </div>
 
