@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "ultimate-readme",
-      "source": "./",
+      "source": "./plugin",
       "description": "GitHub READMEs designed for the one project they describe, without the AI look."
     }
   ]

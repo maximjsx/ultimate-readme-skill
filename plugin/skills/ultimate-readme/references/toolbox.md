@@ -22,9 +22,9 @@ Service at `https://art.maximjsx.com`. Everything you need is below; fetch `/llm
 - Heading: `text`, `size` (56), `width` + `align` for a fixed canvas. Same theme, font, style and size for every heading.
 - Both: `theme` hologram, sunset, ocean, forest, grass, candy, ember, galaxy, mint, neon, peach, ice, mono. Or `colors=ff5f6d,ffc371` (text gradient) and `background=1a0b2e,7b2ff7,f107a3` (banner base, then blobs). `font` pixel, silkscreen, bungee, poppins, lilita, righteous, mono, rubik. `style` 3d, glow, flat, outline. `format=png` for Modrinth, Hangar and SpigotMC.
 - `bg=<url>` (a still PNG or JPG under 4 MB, not a big GIF) blurs a real screenshot behind the banner title, the strongest look for a visual plugin. Needs a public URL such as `https://raw.githubusercontent.com/OWNER/REPO/BRANCH/assets/shot.png`; if the screenshot is not pushed yet, use colors and tell the user the `bg` URL for later.
-- 3D model, rare (see SKILL.md): `curl -s "https://art.maximjsx.com/api/stl?text=NAME&depth=2&format=markdown"` returns an ```` ```stl ```` block GitHub shows as a rotatable model; paste it. `layers=` builds a structure instead: layers from the ground up separated by `|`, rows by `/`, `#` is a block (an arena, a generated shape).
+- 3D model, rare (see SKILL.md): `https://art.maximjsx.com/api/stl?text=NAME&depth=2&format=markdown` returns an ```` ```stl ```` block GitHub shows as a rotatable model; fetch it and paste it. `layers=` builds a structure instead: layers from the ground up separated by `|`, rows by `/`, `#` is a block (an arena, a generated shape).
 
-Download images into `assets/` (`curl -sfo assets/banner.svg "<url>"`) so the README does not depend on the service; hotlinking also works.
+Save the images into `assets/` so the README does not depend on the service; hotlinking also works.
 
 ## Repository cards
 
@@ -47,11 +47,11 @@ Look in the project before asking, and use every link the user gives:
 | SpigotMC URL `.../name.ID/` | id: downloads and rating badges |
 | Hangar URL or `hangar-publish` task | downloads badge, footer link |
 | `maven-publish` to JitPack, Maven Central or an own repo | version badge (own repo: `img.shields.io/maven-metadata/v?metadataUrl=<repo>/<group path>/<artifact>/maven-metadata.xml`), the dependency snippet |
-| `package.json` published to npm | version, downloads, bundle size and node version badges, the `npm i` line |
-| `pyproject.toml` on PyPI | version, downloads and Python versions badges, the `pip install` line |
+| `package.json` published to npm | version, downloads, bundle size and node version badges, the install line |
+| `pyproject.toml` on PyPI | version, downloads and Python versions badges, the install line |
 | `Cargo.toml` on crates.io | version and downloads badges, docs.rs link |
 | `go.mod` | pkg.go.dev badge and link, Go Report Card |
-| `Dockerfile` with a published image | pulls and image size badges, the `docker run` line |
+| `Dockerfile` with a published image | pulls and image size badges, the run line |
 | Codecov or Coveralls in CI | coverage badge |
 | Javadocs on javadoc.io | `javadoc.io/badge2/GROUP/ARTIFACT/javadoc.svg` |
 | YouTube video | a thumbnail that links to the video: `[![Showcase](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://youtu.be/VIDEO_ID)` with `width`, plus a views badge |

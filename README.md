@@ -94,15 +94,15 @@ Any agent the [skills CLI](https://skills.sh) supports (Claude Code, Cursor, Cod
 npx skills add maximjsx/ultimate-readme-skill
 ```
 
-Or copy `skills/ultimate-readme` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project). On claude.ai, zip `skills/ultimate-readme` and upload it under Settings > Capabilities > Skills.
+Or copy `plugin/skills/ultimate-readme` into `~/.claude/skills/` (all projects) or `.claude/skills/` (one project). On claude.ai, zip `plugin/skills/ultimate-readme` and upload it under Settings > Capabilities > Skills.
 
 Then ask for it the way you would ask a person: "write a README for this", "redesign the README", "make my profile README".
 
 <details>
 <summary>Files</summary>
 
-- [`SKILL.md`](skills/ultimate-readme/SKILL.md): collecting facts, sizing, choosing a direction, writing without the AI look
-- [`references/toolbox.md`](skills/ultimate-readme/references/toolbox.md): readme-art parameters, badge sources, Mermaid and layout patterns, loaded only while writing
+- [`SKILL.md`](plugin/skills/ultimate-readme/SKILL.md): collecting facts, sizing, choosing a direction, writing without the AI look
+- [`references/toolbox.md`](plugin/skills/ultimate-readme/references/toolbox.md): readme-art parameters, badge sources, Mermaid and layout patterns, loaded only while writing
 
 </details>
 
