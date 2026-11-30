@@ -18,6 +18,16 @@ The code wins over the old README: when they disagree, write what the code does 
 
 Never invent: no link, id, number, benchmark, screenshot, video, user or feature you did not find. What only the user has (a GIF, a Discord link) is left out and asked for in your reply.
 
+### Revising an existing README
+
+The old README is the author's work, not a draft. Before writing, list every claim, feature, link, badge, image and credit in it. Each one ends up in exactly one of these:
+
+- **Kept**, in the same words when they are good. A clean tagline, a header or banner the author made, a joke that fits: keep them, even if you would have written it differently.
+- **Moved or reshaped**: a bullet list into a table, a link list into a quick-links row, a "Status" section into an alert, a license section into the footer. Reshaping is the default for content that is fine but badly presented.
+- **Dropped**, only for a reason you can name: wrong according to the code, a dead link, a placeholder, an AI tell from section 6. Not because it is long or does not fit your layout.
+
+Think twice before dropping anything completely: most of it can be moved, shortened or put in `<details>` instead. Your reply lists every dropped item with its reason, so the author can disagree. A revision that is shorter than the original has lost something; check what.
+
 ## 2. Size
 
 | The project has | The README gets |
@@ -91,7 +101,9 @@ Never every bullet the same length and shape, never more than one bold-label lis
 - Placeholders: "Coming soon", an invented roadmap, an empty "Screenshots".
 - Bait and nagging: "Your project here 🫵", star requests in several places.
 - The same look as the last README.
+- A tagline with a punchline: a sentence, then a short clever second one ("A cute Protobuf manager. One set of files in, seven libraries out."), a colon followed by a list of three or more things, or three short imperatives ("Paste it, add the error, send the link"). One plain sentence that says what it is, or the author's own tagline.
+- Rewriting the author's good wording into your own voice, or dropping their content without naming it in your reply.
 
 ## Before you finish
 
-Every URL exists, every number is live or checked, every code sample uses real names, the first screen tells a stranger what this is and how to get it, and your reply lists what you left out because only the user has it.
+Every URL exists, every number is live or checked, every item of an old README is kept, moved or named as dropped, every code sample uses real names, the first screen tells a stranger what this is and how to get it, and your reply lists what you left out because only the user has it.
