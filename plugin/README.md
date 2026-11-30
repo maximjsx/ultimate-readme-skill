@@ -8,6 +8,13 @@ It reads the code, the manifest, the tags and the store pages, decides how much 
 
 Banners, title text, headings and buttons come from [readme-art](https://github.com/maximjsx/readme-art) as plain image URLs, so there is no image model and no image generation cost.
 
+Install in Claude Code:
+
+```
+/plugin marketplace add maximjsx/ultimate-readme-skill
+/plugin install ultimate-readme@ultimate-readme-skill
+```
+
 Ask for it the way you would ask a person: "write a README for this", "redesign the README", "make my profile README".
 
 Examples, a before and after, and the full documentation: [github.com/maximjsx/ultimate-readme-skill](https://github.com/maximjsx/ultimate-readme-skill).
