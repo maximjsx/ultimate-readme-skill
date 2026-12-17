@@ -8,7 +8,7 @@ It reads the code, the manifest, the tags and the store pages, decides how much 
 
 Banners, title text, headings and buttons come from [readme-art](https://github.com/maximjsx/readme-art) as plain image URLs, so there is no image model and no image generation cost. Badges come from [shields.io](https://shields.io). Both services receive what the image shows (project name, tag, colors) in the URL; see [PRIVACY.md](https://github.com/maximjsx/ultimate-readme-skill/blob/main/PRIVACY.md).
 
-It works for any language and knows where badges and numbers come from for PyPI, crates.io, Docker Hub, Maven Central, JitPack, Modrinth, SpigotMC, Hangar and bStats.
+It works for any language and knows where badges and numbers come from for the common package registries, the Minecraft plugin sites and bStats.
 
 Ask for it the way you would ask a person: "write a README for this", "redesign the README", "make my profile README".
 
