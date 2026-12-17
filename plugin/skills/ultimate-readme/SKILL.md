@@ -12,7 +12,7 @@ The front page of the project: made with taste for this exact project, clean, a 
 
 Read the code, the manifest (`package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`, `build.gradle.kts`, `pom.xml`, `plugin.yml`), config, commands or CLI flags, `git log`, `git tag`, changelog and the existing README. If the author's other repositories share a look (banner style, badge colors, footer), join it.
 
-Note what the project does in one sentence, who reads it (users, operators, developers, several), what can be shown (an effect, an API, a UI, an output), and every real number and service: releases, versions, package registries, download counts, CI, docs, metrics, and every link the user gave. Each turns into a badge, widget or embed (table in the toolbox).
+Note what the project does in one sentence, who reads it (users, operators, developers, several), what can be shown (an effect, an API, a UI, an output), and every real number and service: releases, versions, package registries, usage counts, CI, docs, metrics, and every link the user gave. Each turns into a badge, widget or embed (table in the toolbox).
 
 The code wins over the old README: when they disagree, write what the code does and list the corrections in your reply. When the published release is newer than the code in the repository, or the manifest is ahead of the last tag, describe the code and mark the difference. Git tags are releases. Two links for the same thing: take the newer one and ask the user. Media from the author's own pages (a store page, a registry page, their image repository) count as found.
 
@@ -33,7 +33,7 @@ Think twice before dropping anything completely: most of it can be moved, shorte
 | The project has | The README gets |
 |---|---|
 | One job, internal or tiny | Plain Markdown, one screen, no banner or badges. A tiny but public project may add a small header image and two or three badges. |
-| A public tool, plugin or library | A hero, a row of badges, features, install, usage, commands/config/API, footer. |
+| A public tool, plugin or library | A hero, a row of badges, features, setup, usage, commands/config/API, footer. |
 | A flagship: many features, users, releases | Also a short table of contents, a compatibility table, a signature element, milestones or stats, contributors. |
 
 A section needs real content; one with nothing to say is left out, contributing included. When a wiki or docs site exists, the README is a hub: what it is, how to get it, one example, links.
@@ -54,16 +54,16 @@ A 3D model (```` ```stl ````) is rare: only a logo on a profile or organization 
 
 ## 4. Order
 
-First screen: hero, one sentence that says what it is, badges, then the download, the install line or the first code sample. Then roughly: quick links (long pages), features (see below), visual projects show instead of tell, compatibility table, installation (download for users, dependency for developers in the ecosystem's usual tool, alternatives in `<details>`), usage (one real example, commands with their permissions or flags, a trimmed config), the signature element where it explains most, milestones and real users, contributing in two sentences, a centered footer with release pages and license.
+First screen: hero, one sentence that says what it is, badges, then the release button, the setup line or the first code sample. Then roughly: quick links (long pages), features (see below), visual projects show instead of tell, compatibility table, setup (the release file for users, dependency for developers in the ecosystem's usual tool, alternatives in `<details>`), usage (one real example, commands with their permissions or flags, a trimmed config), the signature element where it explains most, milestones and real users, contributing in two sentences, a centered footer with release pages and license.
 
 ## 5. Details
 
 - Say what it is once. A banner has the name plus a tag or a subtitle, rarely both, never repeating the sentence under it.
 - Badges: as many as are real and useful, one style, palette colors, icons (`logo=`). Two grouped rows for a flagship.
-- Buttons for the two or three places most readers go next (download, docs, Discord), drawn apart from the banner.
+- Buttons for the two or three places most readers go next (get it, docs, Discord), drawn apart from the banner.
 - Alerts only for what can hurt a user or what most visitors ask first.
 - Name real things: compatible tools, projects using it, versions.
-- Copy-paste blocks stand alone (an address, an install line).
+- Copy-paste blocks stand alone (an address, a setup line).
 - `<details>` for what few readers need; headings in sentence case.
 - A table of contents once the page is long (a flagship, roughly four screens or more): one centered line of links, or a short nested list.
 - Personality, rarely: roughly one README in three gets one touch, most get none, and a revision never adds one just because it is allowed. Pick at most one per README: a ✔ line of facts under the title (`Packet-based ✔ Folia ✔ Versions 1.19.4 - 26.3 ✔`), a single "Leave a ⭐ if you like this library :octocat:" line near the top or the footer, a wink in a caption. They come from the project's tone, never as a fixed slot.

@@ -17,7 +17,7 @@ Service at `https://art.maximjsx.com`. Everything you need is below; fetch `/llm
 - Banner: `title`, then `subtitle` (one line) or `tag` (short pill: `API`, `< LIB >`), rarely both, `width`/`height` (1000x300), `animate=true` (drifting background, SVG only), `seed` (other blob layout).
 - Also: `scene=mountains|forest|ocean|night|city|dunes` (illustrations in the theme colors), `edge=soft` (edges fade out instead of a rounded border), `radius` 0-400, `blur` for `bg` (0 = sharp, for illustrations). Without `title` a scene or `bg` banner is a pure decoration strip, e.g. under a centered title.
 - Particles: `/api/particles?kind=petals` (also leaves, snow, rain, confetti, bubbles, hearts, embers, fireflies, stars, fireworks; `colors=` or `theme=`; `seed=` to vary) is a transparent animated SVG. Float two around a centered title: `<img align="left" width="30%" height="130" src="...&seed=1"><img align="right" width="30%" height="130" src="...&seed=2">` before `<div align="center"><h1>Name</h1>...</div>`.
-- Buttons: `/api/button?text=Download&theme=...` (`color=` one hex from the project palette, `look=solid|dark|outline`, `icon=download|docs|play|chat|star|heart|code|arrow|box`) for download and link buttons, styled apart from the banner. Never a banner as a button. `effect=ring` (light running around the border) or `effect=pulse` (breathing glow) only on purpose: one button per page at most, the main action (install or download) when it sits far from where it is explained, never on every README and never on secondary links.
+- Buttons: `/api/button?text=Get&theme=...` (`color=` one hex from the project palette, `look=solid|dark|outline`, `icon=docs|play|chat|star|heart|code|arrow|box`) for release and link buttons, styled apart from the banner. Never a banner as a button. `effect=ring` (light running around the border) or `effect=pulse` (breathing glow) only on purpose: one button per page at most, the main action (setup or release) when it sits far from where it is explained, never on every README and never on secondary links.
 - Long names (15+ characters) shrink to fit; use a narrower font (`poppins`, `lilita`, `righteous`) or `width=1200` instead of a wide pixel font.
 - Heading: `text`, `size` (56), `width` + `align` for a fixed canvas. Same theme, font, style and size for every heading.
 - Both: `theme` hologram, sunset, ocean, forest, grass, candy, ember, galaxy, mint, neon, peach, ice, mono. Or `colors=ff5f6d,ffc371` (text gradient) and `background=1a0b2e,7b2ff7,f107a3` (banner base, then blobs). `font` pixel, silkscreen, bungee, poppins, lilita, righteous, mono, rubik. `style` 3d, glow, flat, outline. `format=png` for Modrinth, Hangar and SpigotMC.
@@ -40,16 +40,16 @@ Look in the project before asking, and use every link the user gives:
 
 | Found | Gives you |
 |---|---|
-| GitHub repo | release, release date, stars, last commit, license, downloads badges; repo card; contributors wall; star history |
+| GitHub repo | release, release date, stars, last commit, license, usage badges; repo card; contributors wall; star history |
 | `.github/workflows/X.yml` | build badge `github.com/OWNER/REPO/actions/workflows/X.yml/badge.svg` |
 | `new Metrics(this, ID)` or a bStats URL `bstats.org/plugin/bukkit/NAME/ID` | servers and players badges, the live bStats graph |
-| Modrinth URL or the `minotaur`/`modrinth` Gradle task | slug: downloads, version, game versions, followers badges, footer link |
-| SpigotMC URL `.../name.ID/` | id: downloads and rating badges |
-| Hangar URL or `hangar-publish` task | downloads badge, footer link |
+| Modrinth URL or the `minotaur`/`modrinth` Gradle task | slug: usage, version, game versions, followers badges, footer link |
+| SpigotMC URL `.../name.ID/` | id: usage and rating badges |
+| Hangar URL or `hangar-publish` task | usage badge, footer link |
 | `maven-publish` to JitPack, Maven Central or an own repo | version badge (own repo: `img.shields.io/maven-metadata/v?metadataUrl=<repo>/<group path>/<artifact>/maven-metadata.xml`), the dependency snippet |
-| `package.json` published to npm | version, downloads, bundle size and node version badges, the install line |
-| `pyproject.toml` on PyPI | version, downloads and Python versions badges, the install line |
-| `Cargo.toml` on crates.io | version and downloads badges, docs.rs link |
+| `package.json` published to a registry | version, usage, bundle size and node version badges, the setup line |
+| `pyproject.toml` on PyPI | version, usage and Python versions badges, the setup line |
+| `Cargo.toml` on crates.io | version and usage badges, docs.rs link |
 | `go.mod` | pkg.go.dev badge and link, Go Report Card |
 | `Dockerfile` with a published image | pulls and image size badges, the run line |
 | Codecov or Coveralls in CI | coverage badge |
@@ -62,9 +62,9 @@ Look in the project before asking, and use every link the user gives:
 
 ## Badges and icons
 
-A full row is welcome when every badge is real: version, platforms, downloads, users or servers, build, coverage, docs, Discord, license. A flagship can have two centered rows, grouped (numbers on one, links on the other). Same style and palette colors on all of them, each linked to what it shows.
+A full row is welcome when every badge is real: version, platforms, usage, users or servers, build, coverage, docs, Discord, license. A flagship can have two centered rows, grouped (numbers on one, links on the other). Same style and palette colors on all of them, each linked to what it shows.
 
-- shields.io paths: `/github/v/release/OWNER/REPO`, `/github/release-date/...`, `/github/stars/...`, `/github/last-commit/...`, `/github/commit-activity/m/...`, `/github/license/...`, `/github/downloads/OWNER/REPO/total`, `/github/sponsors/USER`, `/modrinth/dt/ID`, `/modrinth/v/ID`, `/modrinth/game-versions/ID`, `/modrinth/followers/ID`, `/hangar/dt/SLUG`, `/spiget/downloads/ID`, `/spiget/rating/ID`, `/curseforge/dt/ID`, `/bstats/servers/ID`, `/bstats/players/ID`, `/maven-central/v/GROUP/ARTIFACT`, `/npm/v/PKG`, `/npm/dm/PKG`, `/bundlephobia/minzip/PKG`, `/node/v/PKG`, `/pypi/v/PKG`, `/pypi/dm/PKG`, `/pypi/pyversions/PKG`, `/crates/v/CRATE`, `/crates/d/CRATE`, `/docsrs/CRATE`, `/docker/pulls/USER/IMAGE`, `/docker/image-size/USER/IMAGE`, `/codecov/c/github/OWNER/REPO`, `/youtube/views/VIDEO_ID`, `/discord/SERVER_ID`. JitPack: `jitpack.io/v/OWNER/REPO.svg`.
+- shields.io paths: `/github/v/release/OWNER/REPO`, `/github/release-date/...`, `/github/stars/...`, `/github/last-commit/...`, `/github/commit-activity/m/...`, `/github/license/...`, `/github/sponsors/USER`, `/modrinth/dt/ID`, `/modrinth/v/ID`, `/modrinth/game-versions/ID`, `/modrinth/followers/ID`, `/hangar/dt/SLUG`, `/spiget/usage/ID`, `/spiget/rating/ID`, `/curseforge/dt/ID`, `/bstats/servers/ID`, `/bstats/players/ID`, `/maven-central/v/GROUP/ARTIFACT`, `/bundlephobia/minzip/PKG`, `/node/v/PKG`, `/pypi/v/PKG`, `/pypi/dm/PKG`, `/pypi/pyversions/PKG`, `/crates/v/CRATE`, `/crates/d/CRATE`, `/docsrs/CRATE`, `/docker/pulls/USER/IMAGE`, `/docker/image-size/USER/IMAGE`, `/codecov/c/github/OWNER/REPO`, `/youtube/views/VIDEO_ID`, `/discord/SERVER_ID`. JitPack: `jitpack.io/v/OWNER/REPO.svg`.
 - Static badges for anything else: `img.shields.io/badge/LABEL-MESSAGE-HEX` (`--` for a dash, `_` for a space).
 - Icons on badges: `&logo=SLUG&logoColor=white` with any Simple Icons slug (discord, modrinth, youtube, kofi, gradle, openjdk, github).
 - `style=flat` is quiet, `style=for-the-badge` is loud; pick one per page.
@@ -99,7 +99,7 @@ Also: `stateDiagram-v2` for game states, `timeline` for releases from `git tag` 
 - **Framed title**: particles left and right of a centered `<h1>` and one line, then a text-free scene banner with `edge=soft` under it. Fits a guide, a profile or a calm project page.
 - **Profile README**: a signature-style SVG of the name, a 3D logo, typing titles (`readme-typing-svg.demolab.com?font=Jersey+10&size=64&color=HEX&repeat=false&width=600&height=70&lines=Projects`), pinned repo cards. Gimmicks fit only here, e.g. a prefilled-issue link plus an Action that adds visitors to a table.
 - **Fork credit** as the very first line: `<div align="center"><sup>Based on <a href="...">OWNER/REPO</a></sup></div>`.
-- **Download button** under the links: a readme-art button (`/api/button`) linking to `releases/latest/download/NAME.jar` (or another asset) when the file name has no version, otherwise to `releases/latest`.
+- **Release button** under the links: a readme-art button (`/api/button`) linking to the latest release asset when the file name has no version, otherwise to `releases/latest`.
 - **Wiki as table of contents**: a numbered list of wiki pages instead of README sections.
 - **Integration in steps**: `**Step 1: Add the dependency**` and so on, one real snippet each, ending with the command that shows it working.
 - **`llms.txt` line** for a library with a big API: "Using an AI assistant? Give it [`llms.txt`](llms.txt)."
