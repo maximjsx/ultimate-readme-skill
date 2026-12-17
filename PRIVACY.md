@@ -6,7 +6,7 @@ ultimate-readme is a set of instructions for Claude. It contains no code, runs n
 
 When Claude adds images or badges to a README, it builds image URLs for two public services and may fetch them to check that they work:
 
-- [art.maximjsx.com](https://art.maximjsx.com) ([readme-art](https://github.com/maximjsx/readme-art), open source) for banners, headings and buttons. The URL holds what the image shows: the project name, a short tag or subtitle, colors, a theme, and optionally the URL of a public screenshot to use as background.
+- [art.maximjsx.com](https://art.maximjsx.com) ([readme-art](https://github.com/maximjsx/readme-art), open source) for banners, headings, buttons, dividers and terminal images. The URL holds what the image shows: the project name, a short tag or subtitle, the commands and output of a terminal image, colors, a theme, and optionally the URL of a public screenshot or logo.
 - [img.shields.io](https://shields.io) for badges. The URL holds the project's public identifiers, such as the GitHub repository or package name.
 
 The same URLs end up in the README, so anyone who views the README loads them too. Put nothing in a README you would not publish.

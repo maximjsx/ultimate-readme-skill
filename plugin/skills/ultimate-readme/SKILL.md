@@ -45,10 +45,10 @@ Profile README (`user/user`): personality welcome, a name banner or signature, t
 Decide five things from the project, not from habit, and never reuse the last README's combination unless it is the same brand:
 
 1. **Palette** from the project: its logo, the material or mood it is about (lava, ice, grass, a storm, a terminal). Banner, headings, buttons, badges and diagrams share it.
-2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling.
-3. **Hero**, one: a readme-art banner (colors, a scene or a blurred screenshot), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
+2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling, `audiowide` tech and racing, `bangers` comic, `pacifico` handwritten and soft, `abril` editorial.
+3. **Hero**, one: a readme-art banner (colors, a line pattern, a scene or a blurred screenshot, with the project's logo when it has one), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
 4. **Rhythm**: image headings for a showy project with few sections, plain `##` for a library or a long page (image headings have no anchor). Mix shapes: tables, a diagram, `<details>`, not only bullet lists.
-5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
+5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a typed terminal session for a command line tool, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
 
 A 3D model (```` ```stl ````) is rare: only a logo on a profile or organization page, or a structure that is literally what the project makes. Never as decoration.
 
@@ -61,6 +61,8 @@ First screen: hero, one sentence that says what it is, badges, then the release 
 - Say what it is once. A banner has the name plus a tag or a subtitle, rarely both, never repeating the sentence under it.
 - Badges: as many as are real and useful, one style, palette colors, icons (`logo=`). Two grouped rows for a flagship.
 - Buttons for the two or three places most readers go next (get it, docs, Discord), drawn apart from the banner.
+- Effects follow the subject: `neon`, `glitch`, `chrome` and `retro` lettering, particles and cut edges each need a reason in the project (a music app, a racing game, a petal effect). `flat`, `glow` or `3d` on a plain background is the normal case. One loud effect per page.
+- Motion: at most two moving images on one screen, and none next to text people have to read.
 - Alerts only for what can hurt a user or what most visitors ask first.
 - Name real things: compatible tools, projects using it, versions.
 - Copy-paste blocks stand alone (an address, a setup line).
@@ -96,7 +98,7 @@ Never every bullet the same length and shape, never more than one bold-label lis
 - Adjective features ("Highly customizable", "Easy to use"); bullets that grow into paragraphs; every bullet a bold label, a colon and a full sentence.
 - The description repeated in intro, features and a closing summary.
 - Contrast framing ("Not a wrapper, but a platform", "Most tools are X. This one...").
-- Kitchen sink: every widget on a small project; badge walls in mixed styles; a badge per technology.
+- Kitchen sink: every widget on a small project; a scene, particles, a loud lettering style and a cut edge in the same banner; a divider after every section; badge walls in mixed styles; a badge per technology.
 - A table of contents on a page that fits on two screens; `---` between every section.
 - Placeholders: "Coming soon", an invented roadmap, an empty "Screenshots".
 - Bait and nagging: "Your project here 🫵", star requests in several places.
