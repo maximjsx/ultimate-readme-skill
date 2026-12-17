@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="760" src="assets/hero.svg" alt="ultimate-readme, a Claude skill">
+<img width="860" src="assets/hero.svg" alt="ultimate-readme, a Claude skill">
 
 **A Claude skill that designs READMEs properly.**
 
@@ -19,6 +19,8 @@ Ask an AI for a README and you get the same page as everyone else: an emoji on e
 It reads the code, the tags and the store pages, decides how much page the project needs, and picks a palette, a font and a hero that fit it. A small plugin gets one clean screen; a big library gets banners, buttons, diagrams and a table of contents. Every link, number and feature on the page is one it found.
 
 The banners, title text, headings and buttons are drawn by [readme-art](https://github.com/maximjsx/readme-art) from a plain URL: vector SVGs in the project's colors, no image model and no image generation cost. Everything on this page, including the headings, came from it.
+
+<img width="100%" src="assets/divider.svg" alt="">
 
 <a id="with-and-without"></a>
 <h2><img height="44" src="assets/heading-with-and-without.svg" alt="With and without"></h2>
@@ -66,6 +68,55 @@ First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRi
   </tr>
 </table>
 
+<a id="what-it-can-draw"></a>
+<h2><img height="44" src="assets/heading-what-it-can-draw.svg" alt="What it can draw"></h2>
+
+Six of the banner backgrounds in readme-art. The skill picks one that fits the subject, or none when a quiet header suits the project better.
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/draw-aurora.svg" alt="Animated aurora banner in mint"></td>
+    <td width="50%"><img src="assets/draw-volcano.svg" alt="Animated volcano banner in lava colors"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Moving aurora, glowing letters</sub></td>
+    <td align="center"><sub>Moving volcano, 3D letters</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/draw-blocks.svg" alt="Voxel landscape banner with stepped corners"></td>
+    <td><img src="assets/draw-space.svg" alt="Space banner with chrome letters"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Voxel landscape with stepped corners, for games</sub></td>
+    <td align="center"><sub>Chrome letters on the left, the planet on the right</sub></td>
+  </tr>
+  <tr>
+    <td><img src="assets/draw-topo.svg" alt="Banner with contour lines"></td>
+    <td><img src="assets/draw-circuit.svg" alt="Banner with circuit lines"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Contour lines, for maps and data</sub></td>
+    <td align="center"><sub>Circuit lines, for hardware and low-level code</sub></td>
+  </tr>
+</table>
+
+Dividers, floating particles and a terminal that types its commands come from the same place.
+
+<details>
+<summary>The URLs behind three of these images</summary>
+
+```
+https://art.maximjsx.com/api/banner?title=Aurora&font=poppins&style=glow&theme=mint&scene=aurora&animate=true&width=800&height=300
+https://art.maximjsx.com/api/banner?title=Circuit&font=mono&style=3d&theme=gold&pattern=circuit&width=800&height=300
+https://art.maximjsx.com/api/divider?kind=line&colors=fcb69f,ff8177,cf556c
+```
+
+The other parameters are in the [toolbox](plugin/skills/ultimate-readme/references/toolbox.md).
+
+</details>
+
+<img width="100%" src="assets/divider.svg" alt="">
+
 <a id="how-it-works"></a>
 <h2><img height="44" src="assets/heading-how-it-works.svg" alt="How it works"></h2>
 
@@ -83,6 +134,8 @@ Badges come from shields.io, and the skill knows where the numbers live for npm,
 <h2><img height="44" src="assets/heading-install.svg" alt="Install"></h2>
 
 Claude Code:
+
+<img width="720" src="assets/terminal-install.svg" alt="Terminal typing the two plugin commands below, then asking for a README">
 
 ```
 /plugin marketplace add maximjsx/ultimate-readme-skill
@@ -111,3 +164,5 @@ Then ask for it the way you would ask a person: "write a README for this", "rede
 <br>
 <sub>For Java code itself, see <a href="https://github.com/maximjsx/ultimate-java-skill">ultimate-java</a> | MIT license</sub>
 </div>
+
+<img width="100%" src="assets/footer-waves.svg" alt="">
