@@ -44,7 +44,7 @@ Look in the project before asking, and use every link the user gives:
 | `.github/workflows/X.yml` | build badge `github.com/OWNER/REPO/actions/workflows/X.yml/badge.svg` |
 | `new Metrics(this, ID)` or a bStats URL `bstats.org/plugin/bukkit/NAME/ID` | servers and players badges, the live bStats graph |
 | Modrinth URL or the `minotaur`/`modrinth` Gradle task | slug: usage, version, game versions, followers badges, footer link |
-| SpigotMC URL `.../name.ID/` | id: usage and rating badges |
+| SpigotMC URL `.../name.ID/` | id: rating badge |
 | Hangar URL or `hangar-publish` task | usage badge, footer link |
 | `maven-publish` to JitPack, Maven Central or an own repo | version badge (own repo: `img.shields.io/maven-metadata/v?metadataUrl=<repo>/<group path>/<artifact>/maven-metadata.xml`), the dependency snippet |
 | `package.json` published to a registry | version, usage, bundle size and node version badges, the setup line |
@@ -64,7 +64,7 @@ Look in the project before asking, and use every link the user gives:
 
 A full row is welcome when every badge is real: version, platforms, usage, users or servers, build, coverage, docs, Discord, license. A flagship can have two centered rows, grouped (numbers on one, links on the other). Same style and palette colors on all of them, each linked to what it shows.
 
-- shields.io paths: `/github/v/release/OWNER/REPO`, `/github/release-date/...`, `/github/stars/...`, `/github/last-commit/...`, `/github/commit-activity/m/...`, `/github/license/...`, `/github/sponsors/USER`, `/modrinth/dt/ID`, `/modrinth/v/ID`, `/modrinth/game-versions/ID`, `/modrinth/followers/ID`, `/hangar/dt/SLUG`, `/spiget/usage/ID`, `/spiget/rating/ID`, `/curseforge/dt/ID`, `/bstats/servers/ID`, `/bstats/players/ID`, `/maven-central/v/GROUP/ARTIFACT`, `/bundlephobia/minzip/PKG`, `/node/v/PKG`, `/pypi/v/PKG`, `/pypi/dm/PKG`, `/pypi/pyversions/PKG`, `/crates/v/CRATE`, `/crates/d/CRATE`, `/docsrs/CRATE`, `/docker/pulls/USER/IMAGE`, `/docker/image-size/USER/IMAGE`, `/codecov/c/github/OWNER/REPO`, `/youtube/views/VIDEO_ID`, `/discord/SERVER_ID`. JitPack: `jitpack.io/v/OWNER/REPO.svg`.
+- shields.io paths: `/github/v/release/OWNER/REPO`, `/github/release-date/...`, `/github/stars/...`, `/github/last-commit/...`, `/github/commit-activity/m/...`, `/github/license/...`, `/github/sponsors/USER`, `/modrinth/dt/ID`, `/modrinth/v/ID`, `/modrinth/game-versions/ID`, `/modrinth/followers/ID`, `/hangar/dt/SLUG`, `/spiget/rating/ID`, `/curseforge/dt/ID`, `/bstats/servers/ID`, `/bstats/players/ID`, `/maven-central/v/GROUP/ARTIFACT`, `/bundlephobia/minzip/PKG`, `/node/v/PKG`, `/pypi/v/PKG`, `/pypi/dm/PKG`, `/pypi/pyversions/PKG`, `/crates/v/CRATE`, `/crates/d/CRATE`, `/docsrs/CRATE`, `/docker/pulls/USER/IMAGE`, `/docker/image-size/USER/IMAGE`, `/codecov/c/github/OWNER/REPO`, `/youtube/views/VIDEO_ID`, `/discord/SERVER_ID`. JitPack: `jitpack.io/v/OWNER/REPO.svg`.
 - Static badges for anything else: `img.shields.io/badge/LABEL-MESSAGE-HEX` (`--` for a dash, `_` for a space).
 - Icons on badges: `&logo=SLUG&logoColor=white` with any Simple Icons slug (discord, modrinth, youtube, kofi, gradle, openjdk, github).
 - `style=flat` is quiet, `style=for-the-badge` is loud; pick one per page.
