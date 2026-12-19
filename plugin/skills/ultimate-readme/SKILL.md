@@ -10,11 +10,11 @@ The front page of the project: made with taste for this exact project, clean, a 
 
 ## 1. Collect
 
-Read the code, the manifest (`package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`, `build.gradle.kts`, `pom.xml`, `plugin.yml`), config, commands or CLI flags, `git log`, `git tag`, changelog and the existing README. If the author's other repositories share a look (banner style, badge colors, footer), join it.
+Read the code, the project manifest or build file, config, commands and their options, the commit history, the release tags, changelog and the existing README. If the author's other repositories share a look (banner style, badge colors, footer), join it.
 
 Note what the project does in one sentence, who reads it (users, operators, developers, several), what can be shown (an effect, an API, a UI, an output), and every real number and service: releases, versions, package registries, usage counts, CI, docs, metrics, and every link the user gave. Each turns into a badge, widget or embed (table in the toolbox).
 
-The code wins over the old README: when they disagree, write what the code does and list the corrections in your reply. When the published release is newer than the code in the repository, or the manifest is ahead of the last tag, describe the code and mark the difference. Git tags are releases. Two links for the same thing: take the newer one and ask the user. Media from the author's own pages (a store page, a registry page, their image repository) count as found.
+The code wins over the old README: when they disagree, write what the code does and list the corrections in your reply. When the published release is newer than the code in the repository, or the manifest is ahead of the last tag, describe the code and mark the difference. Tags are releases. Two links for the same thing: take the newer one and ask the user. Media from the author's own pages (a store page, a registry page, their image repository) count as found.
 
 Never invent: no link, id, number, benchmark, screenshot, video, user or feature you did not find. What only the user has (a GIF, a Discord link) is left out and asked for in your reply.
 
@@ -48,13 +48,13 @@ Decide five things from the project, not from habit, and never reuse the last RE
 2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling, `audiowide` tech and racing, `bangers` comic, `pacifico` handwritten and soft, `abril` editorial.
 3. **Hero**, one: a readme-art banner (colors, a line pattern, a scene or a blurred screenshot, with the project's logo when it has one), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
 4. **Rhythm**: image headings for a showy project with few sections, plain `##` for a library or a long page (image headings have no anchor). Mix shapes: tables, a diagram, `<details>`, not only bullet lists.
-5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a typed terminal session for a command line tool, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
+5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a typed console session for a command line tool, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
 
 A 3D model (```` ```stl ````) is rare: only a logo on a profile or organization page, or a structure that is literally what the project makes. Never as decoration.
 
 ## 4. Order
 
-First screen: hero, one sentence that says what it is, badges, then the release button, the setup line or the first code sample. Then roughly: quick links (long pages), features (see below), visual projects show instead of tell, compatibility table, setup (the release file for users, dependency for developers in the ecosystem's usual tool, alternatives in `<details>`), usage (one real example, commands with their permissions or flags, a trimmed config), the signature element where it explains most, milestones and real users, contributing in two sentences, a centered footer with release pages and license.
+First screen: hero, one sentence that says what it is, badges, then the release button, the setup line or the first code sample. Then roughly: quick links (long pages), features (see below), visual projects show instead of tell, compatibility table, setup (the release file for users, dependency for developers in the ecosystem's usual tool, alternatives in `<details>`), usage (one real example, commands with their permissions or options, a trimmed config), the signature element where it explains most, milestones and real users, contributing in two sentences, a centered footer with release pages and license.
 
 ## 5. Details
 
@@ -90,7 +90,7 @@ Never every bullet the same length and shape, never more than one bold-label lis
 
 - Plain words a maintainer would use. No hype ("seamless", "robust", "powerful", "blazing fast", "effortlessly", "comprehensive", "leverage"), no "..., ensuring X" tails, no lines about the document itself ("The table below shows").
 - Keyboard characters in text: no em or en dashes, arrows, `…`, curly quotes or decorative symbols (`◆ ★ ➤ •`) as separators; use `|`, commas or new lines. Allowed: ✔️ and ❌ in compatibility tables, and the personality touches above.
-- Code samples use the project's real names and compile or run as shown.
+- Code samples use the project's real names and work as shown.
 
 ## 6. Tells
 
