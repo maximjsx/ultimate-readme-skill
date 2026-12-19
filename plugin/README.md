@@ -1,4 +1,4 @@
-# Ultimate README
+![ultimate-readme, a Claude skill](assets/banner.png)
 
 **Claude designs a GitHub README for the one project in front of it, with its own colors, banner, badges and diagrams.**
 
@@ -6,26 +6,22 @@ Ask an AI for a README and you get the same page as everyone else: an emoji on e
 
 ## Same project, same prompt
 
-Wardrobe is a made-up project for this comparison. Open both pages side by side: [without the skill](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/wardrobe-without-skill) and [with ultimate-readme](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/wardrobe).
-
 | Without the skill | With ultimate-readme |
 |---|---|
-| Default badges in mixed colors | Badges in the palette of the banner |
-| A table of contents on a short page | The first screen says what it is and how to get it |
-| A bold label on every bullet | The features in one table |
-| Could belong to any project | Pastel colors taken from the subject |
+| ![A plain README with default badges and a long table of contents](assets/before.jpg) | ![The same project with a pastel banner, matching badges and a table of cosmetics](assets/after.jpg) |
+
+The left page could belong to any project. The right one took its palette from the subject and put the features in a table. Wardrobe is a made-up project for this comparison.
 
 ## Pages it wrote
 
-| Page | What it did there |
+| | |
 |---|---|
-| [FancyPhysics](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/fancyphysics) | Kept the author's own logo as the hero |
-| [HologramLib](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/hologramlib) | Two badge rows and a table of contents for a big library |
-| [SimpleMobRide](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/simplemobride) | Screenshots instead of a feature list |
-| [PassengerAPI](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/passengerapi) | The problem it solves before any code |
-| [Tempest](https://github.com/maximjsx/ultimate-readme-skill/tree/main/examples/tempest) | Storm colors for a weather project, the events as a table |
+| ![README of FancyPhysics](assets/fancyphysics.jpg) | ![README of HologramLib](assets/hologramlib.jpg) |
+| The author's own logo kept as the hero | Two badge rows and a table of contents for a big library |
+| ![README of SimpleMobRide](assets/simplemobride.jpg) | ![README of Tempest](assets/tempest.jpg) |
+| Screenshots instead of a feature list | Storm colors for a weather project, the events as a table |
 
-Tempest was a test prompt, the others are real projects.
+FancyPhysics, HologramLib and SimpleMobRide are real projects. Tempest was a test prompt.
 
 ## How it works
 

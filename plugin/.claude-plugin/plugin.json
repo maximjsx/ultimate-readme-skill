@@ -2,7 +2,7 @@
   "name": "ultimate-readme",
   "displayName": "Ultimate README",
   "description": "Designs a GitHub README for your project: banners, badges and diagrams in its own colors, with only facts from your code.",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "author": {
     "name": "maximjsx"
   },
