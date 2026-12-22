@@ -45,8 +45,8 @@ Profile README (`user/user`): personality welcome, a name banner or signature, t
 Decide five things from the project, not from habit, and never reuse the last README's combination unless it is the same brand:
 
 1. **Palette** from the project: its logo, the material or mood it is about (lava, ice, grass, a storm, a terminal). Banner, headings, buttons, badges and diagrams share it.
-2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling, `audiowide` tech and racing, `bangers` comic, `pacifico` handwritten and soft, `abril` editorial.
-3. **Hero**, one: a readme-art banner (colors, a line pattern, a scene or a blurred screenshot, with the project's logo when it has one), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
+2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling, `audiowide` tech and racing, `bangers` comic, `pacifico` handwritten and soft, `abril` editorial, `caveat` handwriting.
+3. **Hero**, one: a readme-art banner (a layout, a backdrop, a line pattern, a scene or a blurred screenshot, with the project's logo when it has one), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
 4. **Rhythm**: image headings for a showy project with few sections, plain `##` for a library or a long page (image headings have no anchor of their own; the toolbox shows how to add one). Mix shapes: tables, a diagram, `<details>`, not only bullet lists.
 5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a typed console session for a command line tool, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
 
@@ -61,7 +61,8 @@ First screen: hero, one sentence that says what it is, badges, then the release 
 - Say what it is once. A banner has the name plus a tag or a subtitle, rarely both, never repeating the sentence under it.
 - Badges: as many as are real and useful, one style, palette colors, icons (`logo=`). Two grouped rows for a flagship.
 - Buttons for the two or three places most readers go next (get it, docs, Discord), drawn apart from the banner.
-- Effects follow the subject: `neon`, `glitch`, `chrome` and `retro` lettering, particles and cut edges each need a reason in the project (a music app, a racing game, a petal effect). `flat`, `glow` or `3d` on a plain background is the normal case. One loud effect per page.
+- Effects follow the subject: `neon`, `glitch`, `chrome` and `retro` lettering, particles and cut edges each need a reason in the project (a music app, a racing game, a petal effect). `solid`, `flat` or `3d` on a plain background is the normal case. One loud effect per page.
+- Handmade pieces (a note, an arrow, a stamp) are a wink, not a system: one or two per page, where they point at something or warn of something. Drawn keys only when the project has shortcuts or controls.
 - Motion: at most two moving images on one screen, and none next to text people have to read. Offer the still version to readers who turned animations off (toolbox).
 - Alerts only for what can hurt a user or what most visitors ask first.
 - Name real things: compatible tools, projects using it, versions.
@@ -103,6 +104,7 @@ Never every bullet the same length and shape, never more than one bold-label lis
 - Placeholders: "Coming soon", an invented roadmap, an empty "Screenshots".
 - Bait and nagging: "Your project here 🫵", star requests in several places.
 - The same look as the last README.
+- A centered name in a color gradient on a blurred purple gradient. Move the name (`layout=poster`, `split`, `stamp`), change the ground (`backdrop=flat`, `paper`, `halftone`, a pattern, a scene) or use one solid color, whichever fits the project.
 - A tagline with a punchline: a sentence, then a short clever second one ("A cute Protobuf manager. One set of files in, seven libraries out."), a colon followed by a list of three or more things, or three short imperatives ("Paste it, add the error, send the link"). One plain sentence that says what it is, or the author's own tagline.
 - Rewriting the author's good wording into your own voice, or dropping their content without naming it in your reply.
 
