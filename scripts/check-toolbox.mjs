@@ -12,8 +12,8 @@ const response = await fetch(`${SERVICE}/api/options`);
 if (!response.ok) {
   throw new Error(`${SERVICE}/api/options answered ${response.status}`);
 }
-const { themes, buttons, ...lists } = await response.json();
-const options = { themes: Object.keys(themes), ...lists, ...buttons };
+const { themes, buttons, keys, ...lists } = await response.json();
+const options = { themes: Object.keys(themes), ...lists, ...buttons, keyLooks: keys.looks, keyShapes: keys.shapes };
 
 const missing = Object.entries(options).flatMap(([kind, names]) => names
   .filter(name => !SKIPPED.includes(name) && !words.has(name))
