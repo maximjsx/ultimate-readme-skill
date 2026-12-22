@@ -47,7 +47,7 @@ Decide five things from the project, not from habit, and never reuse the last RE
 1. **Palette** from the project: its logo, the material or mood it is about (lava, ice, grass, a storm, a terminal). Banner, headings, buttons, badges and diagrams share it.
 2. **Type**: one display font. Pixel for games and retro, `bungee`/`rubik` blocky, `poppins`/`lilita` friendly, `righteous` playful, `mono` tooling, `audiowide` tech and racing, `bangers` comic, `pacifico` handwritten and soft, `abril` editorial.
 3. **Hero**, one: a readme-art banner (colors, a line pattern, a scene or a blurred screenshot, with the project's logo when it has one), an animated repo card, a quiet logo header (small logo, `# Name`, one bold sentence), the user's screenshot or video, or the product itself when it is visual. Mix tools freely (a repo card on top, readme-art headings below). Screenshots right under the header are the first section, not a second hero.
-4. **Rhythm**: image headings for a showy project with few sections, plain `##` for a library or a long page (image headings have no anchor). Mix shapes: tables, a diagram, `<details>`, not only bullet lists.
+4. **Rhythm**: image headings for a showy project with few sections, plain `##` for a library or a long page (image headings have no anchor of their own; the toolbox shows how to add one). Mix shapes: tables, a diagram, `<details>`, not only bullet lists.
 5. **One signature element** (a flagship may have two): a Mermaid diagram of how the parts talk or of states, a `timeline` of real releases, a chart of measured numbers, a before/after table, a gallery, an animated banner, a typed console session for a command line tool, a contributors wall. At most two Mermaid blocks; other dates and numbers go in tables.
 
 A 3D model (```` ```stl ````) is rare: only a logo on a profile or organization page, or a structure that is literally what the project makes. Never as decoration.
@@ -62,7 +62,7 @@ First screen: hero, one sentence that says what it is, badges, then the release 
 - Badges: as many as are real and useful, one style, palette colors, icons (`logo=`). Two grouped rows for a flagship.
 - Buttons for the two or three places most readers go next (get it, docs, Discord), drawn apart from the banner.
 - Effects follow the subject: `neon`, `glitch`, `chrome` and `retro` lettering, particles and cut edges each need a reason in the project (a music app, a racing game, a petal effect). `flat`, `glow` or `3d` on a plain background is the normal case. One loud effect per page.
-- Motion: at most two moving images on one screen, and none next to text people have to read.
+- Motion: at most two moving images on one screen, and none next to text people have to read. Offer the still version to readers who turned animations off (toolbox).
 - Alerts only for what can hurt a user or what most visitors ask first.
 - Name real things: compatible tools, projects using it, versions.
 - Copy-paste blocks stand alone (an address, a setup line).
@@ -107,5 +107,7 @@ Never every bullet the same length and shape, never more than one bold-label lis
 - Rewriting the author's good wording into your own voice, or dropping their content without naming it in your reply.
 
 ## Before you finish
+
+Look at every generated image, do not trust the address alone: request it with `format=png` and open it. Is the name complete and spelled right, does nothing overlap, is the text easy to read, and does it work on a white page and on a dark one? Images with a transparent background (headings, dividers, particles, outline buttons) are the ones that fail there. Look at them next to each other as well: they should belong to one page. If you cannot open images, say so in your reply.
 
 Every URL exists, every number is live or checked, every item of an old README is kept, moved or named as dropped, every code sample uses real names, the first screen tells a stranger what this is and how to get it, and your reply lists what you left out because only the user has it.
