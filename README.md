@@ -4,7 +4,7 @@
 
 **A Claude skill that designs READMEs properly.**
 
-[![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://agentskills.io)
+[![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/60fd31cb-243f-47db-87b9-ae73b6ca60fd%40anthropic-plugin-directory)
 [![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
 [![skills.sh installs](https://skills.sh/b/maximjsx/ultimate-readme-skill)](https://skills.sh/maximjsx/ultimate-readme-skill)
 [![License](https://img.shields.io/badge/license-MIT-fcb69f?style=flat)](LICENSE)
@@ -14,9 +14,27 @@
 
 </div>
 
-Ask an AI for a README and you get the same page as everyone else: an emoji on every heading, a "Why X?" section, six bullets that each start with a bold label, a wall of badges in five colors. With this skill Claude designs the page for your project instead.
+Ask an AI for a README and you get the same lame and sloppy page as everyone else: an emoji on every heading, six bullets that each start with a bold label and a wall of badges in five colors. 
+
+With this skill Claude designs a themed and professional looking readme for your project instead.
 
 It reads the code, the tags and the store pages, decides how much page the project needs, and picks a palette, a font and a hero that fit it. A small plugin gets one clean screen; a big library gets banners, buttons, diagrams and a table of contents. Every link, number and feature on the page is one it found.
+
+<a id="install"></a>
+<h2><img height="44" src="assets/heading-install.svg" alt="Install"></h2>
+
+Claude Code:
+
+```
+/plugin marketplace add maximjsx/ultimate-readme-skill
+/plugin install ultimate-readme@ultimate-readme-skill
+```
+
+Any agent the [skills CLI](https://skills.sh) supports (Claude Code, Cursor, Codex and others):
+
+```
+npx skills add maximjsx/ultimate-readme-skill
+```
 
 The banners, title text, headings and buttons are drawn by [readme-art](https://github.com/maximjsx/readme-art) from a plain URL: vector SVGs in the project's colors, no image model and no image generation cost. Everything on this page, including the headings, came from it.
 
