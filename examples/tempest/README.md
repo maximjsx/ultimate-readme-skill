@@ -4,9 +4,9 @@
 
 **A Paper plugin that adds tornadoes, thunderstorms, sandstorms and hail you can actually see, with different weather in different parts of the world.**
 
-![Version](https://img.shields.io/badge/version-1.3.0-f5d04c?style=flat&labelColor=12161f)
-![Paper](https://img.shields.io/badge/Paper-1.21.1--1.21.4-6b7a99?style=flat&labelColor=12161f)
-![License](https://img.shields.io/badge/license-MIT-2b3a55?style=flat&labelColor=12161f)
+![Version](https://img.shields.io/badge/version-1.3.0-ebcb8b?style=flat&labelColor=12161f)
+![Paper](https://img.shields.io/badge/Paper-1.21.1--1.21.4-6b8fb3?style=flat&labelColor=12161f)
+![License](https://img.shields.io/badge/license-MIT-3d4c61?style=flat&labelColor=12161f)
 
 <a href="#commands"><img height="52" src="assets/btn-commands.svg" alt="Commands"></a>
 <a href="#for-developers"><img height="52" src="assets/btn-developers.svg" alt="For developers"></a>

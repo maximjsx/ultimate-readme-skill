@@ -4,11 +4,11 @@
 
 **Lets several plugins stack passengers on the same entity without knocking each other's off.**
 
-[![Release](https://img.shields.io/github/v/release/maximjsx/PassengerAPI?style=flat&color=c8742c&logo=github&logoColor=white)](https://github.com/maximjsx/PassengerAPI/releases/latest)
-[![JitPack](https://img.shields.io/jitpack/version/com.github.maximjsx/PassengerAPI?style=flat&color=7a3b1d&label=jitpack)](https://jitpack.io/#maximjsx/PassengerAPI)
-[![Servers](https://img.shields.io/bstats/servers/22033?style=flat&color=c8742c&label=servers)](https://bstats.org/plugin/bukkit/PassengerAPI/22033)
-[![Players](https://img.shields.io/bstats/players/22033?style=flat&color=7a3b1d&label=players)](https://bstats.org/plugin/bukkit/PassengerAPI/22033)
-[![Discord](https://img.shields.io/badge/Discord-join-c8742c?style=flat&logo=discord&logoColor=white)](https://discord.gg/2UTkYj26B4)
+[![Release](https://img.shields.io/github/v/release/maximjsx/PassengerAPI?style=flat&color=a9714b&logo=github&logoColor=white)](https://github.com/maximjsx/PassengerAPI/releases/latest)
+[![JitPack](https://img.shields.io/jitpack/version/com.github.maximjsx/PassengerAPI?style=flat&color=6b432c&label=jitpack)](https://jitpack.io/#maximjsx/PassengerAPI)
+[![Servers](https://img.shields.io/bstats/servers/22033?style=flat&color=a9714b&label=servers)](https://bstats.org/plugin/bukkit/PassengerAPI/22033)
+[![Players](https://img.shields.io/bstats/players/22033?style=flat&color=6b432c&label=players)](https://bstats.org/plugin/bukkit/PassengerAPI/22033)
+[![Discord](https://img.shields.io/badge/Discord-join-a9714b?style=flat&logo=discord&logoColor=white)](https://discord.gg/2UTkYj26B4)
 
 <a href="https://github.com/maximjsx/PassengerAPI/releases/latest"><img height="56" src="assets/download.svg" alt="Download"></a>
 

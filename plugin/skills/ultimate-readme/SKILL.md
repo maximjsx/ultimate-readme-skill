@@ -104,7 +104,7 @@ Never every bullet the same length and shape, never more than one bold-label lis
 - Placeholders: "Coming soon", an invented roadmap, an empty "Screenshots".
 - Bait and nagging: "Your project here 🫵", star requests in several places.
 - The same look as the last README.
-- A centered name in a color gradient on a blurred purple gradient. Move the name (`layout=poster`, `split`, `stamp`), change the ground (`backdrop=flat`, `paper`, `halftone`, a pattern, a scene) or use one solid color, whichever fits the project.
+- A centered name in a color gradient on a blurred purple gradient, a glow, or a rainbow of accents. A few flat colors, one solid title and one idea in the hero: a scene, a pattern, another ground (`backdrop=paper`, `halftone`) or another layout (`poster`, `split`, `stamp`), whichever fits the project. The plain banner is a good answer too.
 - A tagline with a punchline: a sentence, then a short clever second one ("A cute Protobuf manager. One set of files in, seven libraries out."), a colon followed by a list of three or more things, or three short imperatives ("Paste it, add the error, send the link"). One plain sentence that says what it is, or the author's own tagline.
 - Rewriting the author's good wording into your own voice, or dropping their content without naming it in your reply.
 

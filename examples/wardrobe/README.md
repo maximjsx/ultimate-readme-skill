@@ -6,9 +6,9 @@
 
 Packet-based ✔ Paper and Folia ✔ 1.21.4 ✔
 
-![Version](https://img.shields.io/badge/version-2.4.0-ff9a9e?style=flat)
-![PacketEvents](https://img.shields.io/badge/PacketEvents-2.7.0%2B-a18cd1?style=flat)
-![License](https://img.shields.io/badge/license-GPL--3.0-a18cd1?style=flat)
+![Version](https://img.shields.io/badge/version-2.4.0-e8457a?style=flat)
+![PacketEvents](https://img.shields.io/badge/PacketEvents-2.7.0%2B-b01e52?style=flat)
+![License](https://img.shields.io/badge/license-GPL--3.0-b01e52?style=flat)
 
 <a href="#installation"><img height="52" src="assets/btn-install.svg" alt="Install"></a>
 <a href="#developer-api"><img height="52" src="assets/btn-api.svg" alt="Developer API"></a>
@@ -17,7 +17,7 @@ Packet-based ✔ Paper and Folia ✔ 1.21.4 ✔
 
 Players type `/wardrobe`, pick a cosmetic and watch it on a rotating preview mannequin. No entity is ever spawned on the server: every viewer gets their own packets, and a cosmetic only exists on the clients that can see it.
 
-<h2><img height="40" src="assets/heading-cosmetics.svg" alt="Cosmetics"></h2>
+<h2><img height="24" src="assets/heading-cosmetics.svg" alt="Cosmetics"></h2>
 
 | Slot | What the viewer sees |
 |---|---|
@@ -31,7 +31,7 @@ The GUI has a page for each slot. Each cosmetic is unlocked by its own permissio
 
 Cosmetics live in `cosmetics/*.yml` and point at item model ids, so they work with any resource pack, including Nexo and ItemsAdder. What a player has equipped is stored in SQLite or MySQL and loaded and saved off the main thread.
 
-<h2><img height="40" src="assets/heading-how-it-renders.svg" alt="How it renders"></h2>
+<h2><img height="24" src="assets/heading-how-it-renders.svg" alt="How it renders"></h2>
 
 ```mermaid
 sequenceDiagram
@@ -52,7 +52,7 @@ sequenceDiagram
 
 The 48 block view distance is configurable.
 
-<h2 id="installation"><img height="40" src="assets/heading-installation.svg" alt="Installation"></h2>
+<h2 id="installation"><img height="24" src="assets/heading-installation.svg" alt="Installation"></h2>
 
 | Server | 1.21.4 |
 |---|:---:|
@@ -66,7 +66,7 @@ The 48 block view distance is configurable.
 2. Define your cosmetics in `cosmetics/*.yml` with the item model ids from your resource pack.
 3. Give players `wardrobe.use` and the `wardrobe.cosmetic.<id>` permissions for what they may wear.
 
-<h2><img height="40" src="assets/heading-commands.svg" alt="Commands"></h2>
+<h2><img height="24" src="assets/heading-commands.svg" alt="Commands"></h2>
 
 | Command | Permission | Does |
 |---|---|---|
@@ -75,7 +75,7 @@ The 48 block view distance is configurable.
 | `/wardrobe unequip <player> <slot>` | `wardrobe.admin` | Clears one slot of a player. |
 | `/wardrobe reload` | `wardrobe.admin` | Reloads Wardrobe. |
 
-<h2 id="developer-api"><img height="40" src="assets/heading-developer-api.svg" alt="Developer API"></h2>
+<h2 id="developer-api"><img height="26" src="assets/heading-developer-api.svg" alt="Developer API"></h2>
 
 Server owners do not need the API. It is for plugins that equip cosmetics from code or add their own cosmetic types.
 
@@ -115,7 +115,7 @@ Wardrobe.api().equip(player, CosmeticSlot.BALLOON, "red_balloon");
 - `CosmeticEquipEvent` fires before a cosmetic goes on and can be cancelled. `CosmeticUnequipEvent` fires when it comes off.
 - To add your own cosmetic type, implement `CosmeticRenderer`.
 
-<h2><img height="40" src="assets/heading-releases.svg" alt="Releases"></h2>
+<h2><img height="24" src="assets/heading-releases.svg" alt="Releases"></h2>
 
 | Version | Date | Added |
 |---|---|---|

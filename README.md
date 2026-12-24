@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="860" src="assets/hero.svg" alt="ultimate-readme, a Claude skill">
+<img width="860" src="assets/hero.svg" alt="Ultimate README, a Claude skill">
 
 **A Claude skill that designs READMEs properly.**
 
-[![Claude Skill](https://img.shields.io/badge/Claude-skill-cf556c?style=flat&logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/60fd31cb-243f-47db-87b9-ae73b6ca60fd%40anthropic-plugin-directory)
-[![Images](https://img.shields.io/badge/images-readme--art-ff8177?style=flat)](https://github.com/maximjsx/readme-art)
+[![Claude Skill](https://img.shields.io/badge/Claude-skill-96362a?style=flat&logo=claude&logoColor=white)](https://claude.ai/customize/plugins/id/60fd31cb-243f-47db-87b9-ae73b6ca60fd%40anthropic-plugin-directory)
+[![Images](https://img.shields.io/badge/images-readme--art-ee6a45?style=flat)](https://github.com/maximjsx/readme-art)
 [![skills.sh installs](https://skills.sh/b/maximjsx/ultimate-readme-skill)](https://skills.sh/maximjsx/ultimate-readme-skill)
-[![License](https://img.shields.io/badge/license-MIT-fcb69f?style=flat)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-43150f?style=flat)](LICENSE)
 
 <a href="#install"><img align="middle" height="61" src="assets/button-install-ring.svg" alt="Install"></a>
 <a href="#examples"><img align="middle" height="52" src="assets/button-examples.svg" alt="Examples"></a>
@@ -21,7 +21,7 @@ With this skill Claude designs a themed and professional looking readme for your
 It reads the code, the tags and the store pages, decides how much page the project needs, and picks a palette, a font and a hero that fit it. A small plugin gets one clean screen; a big library gets banners, buttons, diagrams and a table of contents. Every link, number and feature on the page is one it found.
 
 <a id="install"></a>
-<h2><img height="44" src="assets/heading-install.svg" alt="Install"></h2>
+<h2><img height="22" src="assets/heading-install.svg" alt="Install"></h2>
 
 Claude Code:
 
@@ -41,7 +41,7 @@ The banners, title text, headings and buttons are drawn by [readme-art](https://
 <img width="100%" src="assets/divider.svg" alt="">
 
 <a id="with-and-without"></a>
-<h2><img height="44" src="assets/heading-with-and-without.svg" alt="With and without"></h2>
+<h2><img height="23" src="assets/heading-with-and-without.svg" alt="With and without"></h2>
 
 Wardrobe is a made-up cosmetics plugin. Same code, same prompt, Claude without the skill on the left, with it on the right.
 
@@ -56,10 +56,10 @@ Wardrobe is a made-up cosmetics plugin. Same code, same prompt, Claude without t
   </tr>
 </table>
 
-The left one is correct but could belong to any plugin: default badges in mixed colors, a table of contents on a short page, `---` between sections, a bold label on every bullet. The right one took a pastel palette from the subject, put the cosmetic slots in a table and explains the packet flow with one diagram.
+The left one is correct but could belong to any plugin: default badges in mixed colors, a table of contents on a short page, `---` between sections, a bold label on every bullet. The right one took a candy palette and cut-paper shapes from the subject, put the cosmetic slots in a table and explains the packet flow with one diagram.
 
 <a id="examples"></a>
-<h2><img height="44" src="assets/heading-examples.svg" alt="Examples"></h2>
+<h2><img height="22" src="assets/heading-examples.svg" alt="Examples"></h2>
 
 First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRide, PassengerAPI and FancyDamageIndicator are real plugins, written from their repositories; Tempest was a test prompt like Wardrobe. Click one for the whole page.
 
@@ -87,7 +87,7 @@ First screens of READMEs the skill wrote. FancyPhysics, HologramLib, SimpleMobRi
 </table>
 
 <a id="what-it-can-draw"></a>
-<h2><img height="44" src="assets/heading-what-it-can-draw.svg" alt="What it can draw"></h2>
+<h2><img height="22" src="assets/heading-what-it-can-draw.svg" alt="What it can draw"></h2>
 
 Six of the banner backgrounds in readme-art. The skill picks one that fits the subject, or none when a quiet header suits the project better.
 
@@ -97,16 +97,16 @@ Six of the banner backgrounds in readme-art. The skill picks one that fits the s
     <td width="50%"><img src="assets/draw-volcano.svg" alt="Animated volcano banner in lava colors"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Moving aurora, glowing letters</sub></td>
-    <td align="center"><sub>Moving volcano, 3D letters</sub></td>
+    <td align="center"><sub>Moving aurora over a wood</sub></td>
+    <td align="center"><sub>Moving volcano with its plume</sub></td>
   </tr>
   <tr>
     <td><img src="assets/draw-blocks.svg" alt="Voxel landscape banner with stepped corners"></td>
-    <td><img src="assets/draw-space.svg" alt="Space banner with chrome letters"></td>
+    <td><img src="assets/draw-space.svg" alt="Space banner with a ringed planet"></td>
   </tr>
   <tr>
     <td align="center"><sub>Voxel landscape with stepped corners, for games</sub></td>
-    <td align="center"><sub>Chrome letters on the left, the planet on the right</sub></td>
+    <td align="center"><sub>A planet too large for the poster</sub></td>
   </tr>
   <tr>
     <td><img src="assets/draw-topo.svg" alt="Banner with contour lines"></td>
@@ -118,15 +118,15 @@ Six of the banner backgrounds in readme-art. The skill picks one that fits the s
   </tr>
 </table>
 
-Dividers, floating particles and a terminal that types its commands come from the same place.
+Every scene and pattern can move, and rain, snow, petals or confetti can fall behind the title. Dividers and a terminal that types its commands come from the same place.
 
 <details>
 <summary>The URLs behind three of these images</summary>
 
 ```
-https://art.maximjsx.com/api/banner?title=Aurora&font=poppins&style=glow&theme=mint&scene=aurora&animate=true&width=800&height=300
-https://art.maximjsx.com/api/banner?title=Circuit&font=mono&style=3d&theme=gold&pattern=circuit&width=800&height=300
-https://art.maximjsx.com/api/divider?kind=line&colors=fcb69f,ff8177,cf556c
+https://art.maximjsx.com/api/banner?title=Aurora&font=poppins&theme=mint&scene=aurora&animate=true&width=800&height=300
+https://art.maximjsx.com/api/banner?title=Circuit&font=mono&theme=gold&pattern=circuit&animate=true&width=800&height=300
+https://art.maximjsx.com/api/divider?kind=line&theme=peach
 ```
 
 The other parameters are in the [toolbox](plugin/skills/ultimate-readme/references/toolbox.md).
@@ -136,7 +136,7 @@ The other parameters are in the [toolbox](plugin/skills/ultimate-readme/referenc
 <img width="100%" src="assets/divider.svg" alt="">
 
 <a id="how-it-works"></a>
-<h2><img height="44" src="assets/heading-how-it-works.svg" alt="How it works"></h2>
+<h2><img height="23" src="assets/heading-how-it-works.svg" alt="How it works"></h2>
 
 | Step | What happens |
 |---|---|
@@ -149,7 +149,7 @@ The other parameters are in the [toolbox](plugin/skills/ultimate-readme/referenc
 Badges come from shields.io, and the skill knows where the numbers live for npm, PyPI, crates.io, Docker Hub, Maven Central, JitPack, Modrinth, SpigotMC, Hangar and bStats. Whatever it can't find, like a showcase video or a Discord invite, it leaves out and asks you for.
 
 <a id="install"></a>
-<h2><img height="44" src="assets/heading-install.svg" alt="Install"></h2>
+<h2><img height="22" src="assets/heading-install.svg" alt="Install"></h2>
 
 Claude Code:
 

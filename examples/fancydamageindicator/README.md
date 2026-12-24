@@ -6,9 +6,9 @@
 
 Packet-based ✔ Folia ✔ 1.19.4+ ✔
 
-[![Release](https://img.shields.io/github/v/release/maximjsx/FancyDamageIndicator?style=flat&color=ff4700&logo=github&logoColor=white)](https://github.com/maximjsx/FancyDamageIndicator/releases/latest)
-[![Java](https://img.shields.io/badge/Java-17-ff0070?style=flat&logo=openjdk&logoColor=white)](build.gradle)
-[![Discord](https://img.shields.io/badge/Discord-join-00d45c?style=flat&logo=discord&logoColor=white)](https://discord.gg/2UTkYj26B4)
+[![Release](https://img.shields.io/github/v/release/maximjsx/FancyDamageIndicator?style=flat&color=e8481f&logo=github&logoColor=white)](https://github.com/maximjsx/FancyDamageIndicator/releases/latest)
+[![Java](https://img.shields.io/badge/Java-17-54150f?style=flat&logo=openjdk&logoColor=white)](build.gradle)
+[![Discord](https://img.shields.io/badge/Discord-join-ff7a2e?style=flat&logo=discord&logoColor=white)](https://discord.gg/2UTkYj26B4)
 
 <a href="https://github.com/maximjsx/FancyDamageIndicator/releases/latest"><img height="48" src="assets/button-download.svg" alt="Download"></a>
 <a href="https://www.youtube.com/watch?v=7XsK_TypFbU"><img height="48" src="assets/button-showcase.svg" alt="Showcase video"></a>

@@ -13,15 +13,15 @@ Everything is made of display entities, so players need no resource pack and no 
 <a href="https://jitpack.io/#maximjsx/FancyPhysics"><img src="https://jitpack.io/v/maximjsx/FancyPhysics.svg" alt="JitPack"></a>
 <a href="LICENSE"><img src="https://img.shields.io/github/license/maximjsx/FancyPhysics?style=flat&color=ee6757" alt="License"></a>
 
-<a href="https://modrinth.com/plugin/fancyphysics"><img height="52" src="assets/btn-modrinth.svg" alt="Download on Modrinth"></a>
-<a href="https://www.spigotmc.org/resources/110500/"><img height="52" src="assets/btn-spigotmc.svg" alt="Download on SpigotMC"></a>
-<a href="https://discord.gg/2UTkYj26B4"><img height="52" src="assets/btn-discord.svg" alt="Discord"></a>
+<a href="https://modrinth.com/plugin/fancyphysics"><img height="51" src="assets/btn-modrinth.svg" alt="Download on Modrinth"></a>
+<a href="https://www.spigotmc.org/resources/110500/"><img height="51" src="assets/btn-spigotmc.svg" alt="Download on SpigotMC"></a>
+<a href="https://discord.gg/2UTkYj26B4"><img height="51" src="assets/btn-discord.svg" alt="Discord"></a>
 
 <img width="720" src="https://i.imgur.com/5eyNF1F.gif" alt="Fancy Physics in game">
 
 </div>
 
-<h2><img height="48" src="assets/h-what-it-does.svg" alt="What it does"></h2>
+<h2><img height="28" src="assets/h-what-it-does.svg" alt="What it does"></h2>
 
 | When | Players see |
 |---|---|
@@ -36,7 +36,7 @@ Everything is made of display entities, so players need no resource pack and no 
 
 Trees and blown up terrain can grow back after a delay, spawn and chosen worlds can be left alone, and any block can get its own particle material or custom model data.
 
-<h2><img height="48" src="assets/h-install.svg" alt="Install"></h2>
+<h2><img height="28" src="assets/h-install.svg" alt="Install"></h2>
 
 1. Download the jar from [Modrinth](https://modrinth.com/plugin/fancyphysics), [SpigotMC](https://www.spigotmc.org/resources/110500/) or the [releases](https://github.com/maximjsx/FancyPhysics/releases).
 2. Put it in the `plugins` folder.
@@ -44,14 +44,14 @@ Trees and blown up terrain can grow back after a delay, spawn and chosen worlds 
 
 Runs on Spigot, Paper and Purpur 1.19.4 to 1.21.4 with Java 17 or newer. 1.19.4 is the floor because that is the version that added display entities.
 
-<h2><img height="48" src="assets/h-commands.svg" alt="Commands"></h2>
+<h2><img height="28" src="assets/h-commands.svg" alt="Commands"></h2>
 
 | Command | What it does | Permission |
 |---|---|---|
 | `/fancyphysics reload` | Reloads `config.yml` | `fancyphysics.commands` or `fancyphysics.admin` |
 | `/fancyphysics clear-particles` | Removes every Fancy Physics particle in the loaded chunks | `fancyphysics.commands` or `fancyphysics.admin` |
 
-<h2><img height="48" src="assets/h-config.svg" alt="Config"></h2>
+<h2><img height="28" src="assets/h-config.svg" alt="Config"></h2>
 
 The switches most servers touch first:
 
@@ -141,7 +141,7 @@ BlockParticleSettings:
 
 </details>
 
-<h2><img height="48" src="assets/h-for-developers.svg" alt="For developers"></h2>
+<h2><img height="28" src="assets/h-for-developers.svg" alt="For developers"></h2>
 
 Spawn particles yourself, or change and cancel the ones Fancy Physics makes. Add the plugin through JitPack and list `FancyPhysics` under `depend` in your `plugin.yml`.
 
